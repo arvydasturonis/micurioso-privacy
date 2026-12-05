@@ -30,9 +30,9 @@
 
 <h1>MiCurioso</h1>
 <p class="updated">
-  <span class="lt">Privatumo politika · paskutinį kartą atnaujinta: 2026-09-20</span>
-  <span class="en">Privacy policy · last updated: 2026-09-20</span>
-  <span class="es">Política de privacidad · última actualización: 2026-09-20</span>
+  <span class="lt">Privatumo politika · paskutinį kartą atnaujinta: 2026-12-05</span>
+  <span class="en">Privacy policy · last updated: 2026-12-05</span>
+  <span class="es">Política de privacidad · última actualización: 2026-12-05</span>
 </p>
 
 <div class="toggle" role="group" aria-label="Language">
@@ -60,8 +60,10 @@ skiltį „Paskyra ir tinklinės savybės“.
 Programėlė vietoje, tavo telefono atmintyje, saugo: kolekcijos daiktų nuotraukas,
 jų aprašymus ir kitus lauko duomenis (pvz., šalis, kaina, įsigijimo vieta), žymes
 (tags) ir, jei suteiki leidimą, GPS koordinates, pagal kurias automatiškai užpildoma
-įsigijimo vieta. Šie duomenys niekur automatiškai neišsiunčiami — jie lieka tavo
-įrenginyje, kol pats juos ištrini arba pašalini programėlę.
+įsigijimo vieta. Šie duomenys lieka tavo įrenginyje, kol pats juos ištrini arba
+pašalini programėlę. Vienintelė išimtis, kai jie išsiunčiami automatiškai, yra
+<strong>automatinė atsarginė kopija į tavo Google Drive</strong>, jei ją pats įjungi
+(žr. skiltį „Atsarginės kopijos“).
 </p>
 
 <h2>Kameros naudojimas</h2>
@@ -148,15 +150,32 @@ paskyrą) arba per
 <p>
 Programėlė leidžia eksportuoti visą kolekciją į vieną zip failą bei ją importuoti
 atgal. Šį failą sukuria ir juo dalinasi (pvz., išsaugo debesyje ar nusiunčia sau)
-pats naudotojas, naudodamasis telefono standartiniu dalinimosi meniu — programėlė
-pati failo niekur automatiškai neįkelia.
+pats naudotojas, naudodamasis telefono standartiniu dalinimosi meniu.
+</p>
+<p>
+<strong>Automatinė kopija į Google Drive</strong> (neprivaloma, pagal nutylėjimą
+išjungta). Ją įjungus, programėlė kas 7 dienas, tik prisijungus prie Wi-Fi, sukuria
+tą patį zip failą (visa kolekcija: duomenų bazė su aprašymais, kainomis, įsigijimo
+vietomis ir pan., bei nuotraukos) ir įkelia jį į <strong>tavo paties</strong> Google
+Drive aplanką „MiCurioso“. Laikomos 3 naujausios kopijos. Programėlė prašo tik
+<code>drive.file</code> leidimo — ji mato tik savo pačios sukurtus failus, ne kitą
+tavo Google Drive turinį. Kopija keliauja tiesiai iš telefono į tavo Google paskyrą;
+programėlės kūrėjas jos negauna ir nemato. Kopijas gali bet kada tvarkyti ar
+ištrinti pačiame Google Drive. Kopiją galima atkurti programėlėje („Atkurti iš Google
+Drive“). Šiam saugojimui taikomos Google paslaugų sąlygos ir privatumo politika.
+</p>
+<p>
+Keičiant telefoną standartiniu Android perkėlimu iš seno įrenginio į naują,
+kolekcija perkeliama kartu. Į Google debesies automatinę Android atsarginę kopiją
+kolekcija neįtraukiama.
 </p>
 
 <h2>Duomenų ištrynimas</h2>
 <p>
 Bet kurį kolekcijos įrašą gali ištrinti tiesiogiai programėlėje. Pašalinus
 programėlę iš telefono, visi jos sukurti duomenys (duomenų bazė ir nuotraukos)
-ištrinami kartu su ja.
+ištrinami kartu su ja. Automatinės kopijos tavo Google Drive lieka, kol jas ištrini
+pats (aplankas „MiCurioso“).
 </p>
 <p>
 Jei esi susikūręs paskyrą, ją ištrinti gali programėlėje (Nustatymai → Paskyra →
@@ -202,8 +221,10 @@ to publish some categories to the server — <strong>only if you choose to</stro
 The app stores locally, in your phone's storage: photos of the items in your
 collection, their descriptions and other field values (for example country, price,
 place of purchase), tags, and — if you grant permission — GPS coordinates used to
-fill in the place of purchase automatically. None of this is sent anywhere
-automatically; it stays on your device until you delete it or uninstall the app.
+fill in the place of purchase automatically. It stays on your device until you
+delete it or uninstall the app. The only case where it is sent automatically is the
+<strong>automatic backup to your Google Drive</strong>, if you turn it on yourself
+(see “Backups”).
 </p>
 
 <h2>Use of the camera</h2>
@@ -289,14 +310,32 @@ account) or through the
 <p>
 The app lets you export your whole collection into a single zip file and import it
 back. That file is created and shared by you (for example saved to cloud storage or
-sent to yourself) through your phone's standard share menu — the app never uploads
-it anywhere on its own.
+sent to yourself) through your phone's standard share menu.
+</p>
+<p>
+<strong>Automatic backup to Google Drive</strong> (optional, off by default). When you
+turn it on, every 7 days and only on Wi-Fi the app creates the same zip file (the whole
+collection: the database with descriptions, prices, places of purchase and so on, plus
+the photos) and uploads it to the “MiCurioso” folder in <strong>your own</strong>
+Google Drive. The 3 newest backups are kept. The app asks only for the
+<code>drive.file</code> permission — it can see only the files it created itself, not
+the rest of your Google Drive. The backup goes straight from your phone to your Google
+account; the app's developer does not receive or see it. You can manage or delete the
+backups in Google Drive at any time, and restore one in the app (“Restore from Google
+Drive”). Google's terms of service and privacy policy apply to this storage.
+</p>
+<p>
+When you switch phones using Android's standard device-to-device transfer, your
+collection is transferred too. It is not included in Android's automatic backup to
+Google's cloud.
 </p>
 
 <h2>Deleting your data</h2>
 <p>
 You can delete any item in your collection directly in the app. Uninstalling the app
-deletes all data it created (the database and the photos) along with it.
+deletes all data it created (the database and the photos) along with it. Automatic
+backups in your Google Drive remain until you delete them yourself (the “MiCurioso”
+folder).
 </p>
 <p>
 If you have created an account, you can delete it in the app (Settings → Account →
@@ -344,9 +383,11 @@ publicar algunas categorías en el servidor — <strong>solo si tú lo eliges</s
 La aplicación guarda localmente, en el almacenamiento de tu teléfono: fotos de los
 elementos de tu colección, sus descripciones y otros valores de campos (por ejemplo,
 país, precio, lugar de compra), etiquetas y — si concedes el permiso — coordenadas GPS
-utilizadas para rellenar automáticamente el lugar de compra. Nada de esto se envía a
-ningún sitio automáticamente; permanece en tu dispositivo hasta que lo elimines o
-desinstales la aplicación.
+utilizadas para rellenar automáticamente el lugar de compra. Todo esto
+permanece en tu dispositivo hasta que lo elimines o
+desinstales la aplicación. El único caso en que se envía automáticamente es la
+<strong>copia automática en tu Google Drive</strong>, si la activas tú (consulta
+«Copias de seguridad»).
 </p>
 
 <h2>Uso de la cámara</h2>
@@ -439,14 +480,33 @@ Eliminar cuenta) o a través de la
 La aplicación te permite exportar toda tu colección a un único archivo zip e importarla
 de nuevo. Ese archivo lo creas y compartes tú (por ejemplo, guardándolo en un
 almacenamiento en la nube o enviándotelo a ti mismo) mediante el menú estándar para
-compartir de tu teléfono; la aplicación nunca lo sube a ningún sitio por su cuenta.
+compartir de tu teléfono.
+</p>
+<p>
+<strong>Copia automática en Google Drive</strong> (opcional, desactivada por defecto).
+Si la activas, cada 7 días y solo con Wi-Fi la aplicación crea el mismo archivo zip
+(toda la colección: la base de datos con descripciones, precios, lugares de compra,
+etc., y las fotos) y lo sube a la carpeta «MiCurioso» de <strong>tu propio</strong>
+Google Drive. Se guardan las 3 copias más recientes. La aplicación solo solicita el
+permiso <code>drive.file</code>: únicamente ve los archivos que ella misma creó, no el
+resto de tu Google Drive. La copia va directamente de tu teléfono a tu cuenta de
+Google; el desarrollador de la aplicación no la recibe ni la ve. Puedes gestionar o
+eliminar las copias en Google Drive en cualquier momento y restaurar una en la
+aplicación («Restaurar desde Google Drive»). A este almacenamiento se aplican las
+condiciones del servicio y la política de privacidad de Google.
+</p>
+<p>
+Al cambiar de teléfono con la transferencia estándar de Android de un dispositivo a
+otro, tu colección se transfiere también. No se incluye en la copia de seguridad
+automática de Android en la nube de Google.
 </p>
 
 <h2>Eliminación de tus datos</h2>
 <p>
 Puedes eliminar cualquier elemento de tu colección directamente en la aplicación. Al
 desinstalar la aplicación se eliminan con ella todos los datos que creó (la base de
-datos y las fotos).
+datos y las fotos). Las copias automáticas en tu Google Drive permanecen hasta que las
+elimines tú (carpeta «MiCurioso»).
 </p>
 <p>
 Si has creado una cuenta, puedes eliminarla desde la aplicación (Ajustes → Cuenta →
