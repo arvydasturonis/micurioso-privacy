@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.5.2",
+    "date": "2026-12-05",
+    "type": "build",
+    "lt": "Automatinė atsarginė kopija į Google Drive: įjunkite Įrankiuose — kolekcija su nuotraukomis kas savaitę išsaugoma jūsų Drive, o atkurti galima tiesiai iš programos. Taip pat Expo SDK 58 pataisos.",
+    "en": "Automatic backup to Google Drive: turn it on in Tools — your collection, photos included, is saved to your Drive weekly and can be restored right from the app. Also Expo SDK 58 fixes.",
+    "es": "Copia de seguridad automática en Google Drive: actívala en Herramientas — tu colección, con fotos, se guarda cada semana en tu Drive y puedes restaurarla desde la app. También correcciones de Expo SDK 58."
+  },
+  {
     "version": "0.5.1",
     "date": "2026-11-22",
     "type": "ota",
